@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US Bookkeeping and Accounting Cost Index 2026"
+abstract: "Wage and compensation benchmarks from BLS (OEWS and ECEC) and Robert Half's 2027 Salary Guide, published prices from seven US outsourced bookkeeping and accounting providers, and Finbryn's own published US rate card. Every figure was re-checked against the publisher's own live page on 2026-10-21. Finbryn sells outsourced bookkeeping services in the US and competes with the providers listed."
+authors:
+  - name: "Finbryn"
+    website: "https://finbryn.com"
+date-released: "2026-10-21"
+version: "2026.2"
+url: "https://finbryn.com/us/guides/us-bookkeeping-cost-index-2026"
+repository-code: "https://github.com/aliasif97/us-bookkeeping-cost-index-2026"
+license: "CC-BY-4.0"
+keywords:
+  - bookkeeping
+  - accounting
+  - cost index
+  - small business
+  - United States
+  - open data
